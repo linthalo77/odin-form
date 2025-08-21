@@ -78,6 +78,7 @@ a,a:visited {
     justify-content: center;
     background-color: #f9fafb;
     flex-grow: 0;
+    min-width: 30vw;
 }
 
 .header-text {
