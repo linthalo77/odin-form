@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up Form</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="logo-container">
+        <img src="./img/leaf-background.avif" alt="Picture of leafs by Halie West">
+        <div class="img-footer">Photo by <a href="https://unsplash.com/@haliewestphoto" target="_blank" rel="noopener noreferrer">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank" rel="noopener noreferrer">Unsplash</a></div>
+        <div class="logo">
+            <img src="./img/odin-lined.png" alt="Logo of the Odin Project">
+            <div class="logo-text">Odin</div>
+        </div>
+    </div>
+    
+
+    <div class="content">
+        <div class="header-text">
+            <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <i>now</i> to get started!</p>
+            <p>You <i>know</i> you want to.</p>
+        </div>
+        <div>
+            <form id="sign-up-form" action="./form-data" method="post">
+                <legend>Let's do this!</legend>  
+
+                <div class="form-content">
+                    <div class="form-content-left">
+                    <div class="field">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="user_first-name">
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="user_email">
+                    </div>
+                    <div class="field">
+                            <label for="password">Password:</label>
+                            <input type="password" id="password" name="user_password" required>
+                        </div>
+                    
+                    
+                    </div>
+                    <div class="form-content-right">
+                        <div class="field">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="user_last-name">
+                        </div>
+                        <div class="field">
+                            <label for="phone-number">Phone Number</label>
+                            <input type="tel" id="phone-number" name="user_phone-number">
+                        </div>
+                        
+                        <div class="field">
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" name="user_confirm-password" required>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            <button type="submit" form="sign-up-form">Create Account</button>
+            <div class="login-text">
+                <p>Already have an account? <a class="login-link">Log in</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
